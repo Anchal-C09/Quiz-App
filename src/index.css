@@ -1,0 +1,71 @@
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column; /* Stack heading above quiz */
+  align-items: center;    /* Center horizontally */
+  justify-content: flex-start;
+  text-align: center;
+  padding: 20px;
+}
+
+.app-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.question-card {
+  background: #f9f9f9;
+  padding: 20px;
+  margin: auto;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ddd;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.option {
+  padding: 10px;
+  background: #eee;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.option:hover {
+  background: #ddd;
+}
+
+.option.correct {
+  background-color: #c8f7c5;
+  border: 2px solid green;
+}
+
+.option.incorrect {
+  background-color: #f7c5c5;
+  border: 2px solid red;
+}
+
+.timer {
+  font-weight: bold;
+  color: #444;
+}
+
+.result {
+  margin-top: 40px;
+}
